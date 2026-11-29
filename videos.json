@@ -9,8 +9,69 @@
     "20:30"
   ],
   "timezone": "Africa/Johannesburg",
-  "updated_at": "2026-11-28T12:04:27+02:00",
+  "updated_at": "2026-11-29T06:04:13+02:00",
   "videos": [
+    {
+      "id": "j15P_FsjyXc",
+      "title": "How Claude Completely CHANGED Graham Stephan’s Life",
+      "channel": "The Iced Coffee Hour Clips",
+      "upload_date": "20261126",
+      "duration_seconds": 780,
+      "thumbnail": "https://i.ytimg.com/vi/j15P_FsjyXc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=j15P_FsjyXc",
+      "description": "Meet Silvia — the AI agent custom-built for managing your personal finances. Connect your accounts, investments, and assets in one place to unlock personalized financial insights without compromising your privacy. Join 20,000+ investors who have connected $60 billion of assets to Silvia and get started for free: https://silvia.com/?utm_source=icedcoffee&utm_medium=paid_video&utm_campaign=clips\nEpisode Link ►https://youtu.be/sZ3msOBQ9c8?si=pCbPGyk21hk3qknf\nEpisode Title ►EMERGENCY UPLOAD: The Stock Market Is Under Attack - Do This Now! | MeetKevin\n\nCheck out our Stock Portfolios on Blossom Social:\n𝗚𝗥𝗔𝗛𝗔𝗠: https://link.blossomsocial.com/7uYa/52t1ni9u\n𝗝𝗔𝗖𝗞: https://link.blossomsocial.com/7uYa/svwwig3t\n\nBuy an Iced Coffee Hour HAT Here: https://icedcoffeemerch.com/products/iced-coffee-hour-trucker-hat?variant=47233014628591\n\n🚨𝗖𝗢𝗡𝗡𝗘𝗖𝗧 𝗪𝗜𝗧𝗛 𝗨𝗦🚨\n\n𝗜𝗚: https://www.instagram.com/icedcoffeehour \n𝗝𝗔𝗖𝗞: https://www.instagram.com/jlsselby\n𝗚𝗥𝗔𝗛𝗔𝗠: //www.instagram.com/gpstephan\n\n𝗖𝗹𝗶𝗽𝘀 𝗖𝗵𝗮𝗻𝗻𝗲𝗹: ➡️ https://www.youtube.com/c/TheIcedCoffeeHourClips\n𝗫.𝗰𝗼𝗺: ➡️ https://x.com/TheICHpodcast\n𝗧𝗶𝗸𝗧𝗼𝗸: ➡️ https://www.tiktok.com/@theicedcoffeehour\n𝗦𝗽𝗼𝘁𝗶𝗳𝘆: https://open.spotify.com/show/5c2uoXBQkOjIiCOf60jJj7 \n𝗔𝗽𝗽𝗹𝗲: https://podcasts.apple.com/us/podcast/the-iced-coffee-hour/id1515070058\n\nGraham's Favorite Credit Cards: https://secure.moneymatchup.com/ich-cards\nSponsored: We may earn a commission if you sign up using this link.\n\nTimestamps:\n0:00 Graham Stephan's AI assistant Greg\n5:44 Why you should disconnect your bank from apps\n8:01 Is AI making the world better?\n8:26 Why AI productivity isn't showing up in earnings\n11:58 How Claude is transforming their business\n\nFor sponsorships or business inquiries reach out to: icedcoffeehourpartnerships@gmail.com\n\nFor Podcast Inquiries, please DM @icedcoffeehour on Instagram!",
+      "summary": "In this Iced Coffee Hour clip, podcast co-hosts Graham Stephan and Jack Selby, together with guest Kevin (Meet Kevin), describe how a Claude-based AI agent named \"Greg\" now runs core parts of their podcast's operations. Jack built Greg to live inside a dedicated email account and the show's group chat at a cost of $200 a month; it vets incoming guest-booking applications against the hosts' own criteria, independently researching applicants before escalating only promising fits for human review, and it handles calendar additions and recall of past conversations. Graham estimates the value Greg delivers at roughly $36,000 a year, a figure Jack says may be an underestimate, because Greg has retention, views, and like data across hundreds of past episodes and can instantly forecast, using historical comparisons, whether a prospective guest's angle is likely to over- or under-perform.\n\nThe hosts frame the right way to use such agents as an extension of yourself rather than a replacement, insisting AI should never be given full autonomy to send or sign off emails on a person's behalf. On security, Graham says Greg runs on its own dedicated hardware that has never been logged into any other account or service, bought specifically to isolate the agent; Kevin draws a parallel to people buying separate Mac Minis for \"claw bot\"-style AI agents instead of granting one full computer access on a personal laptop, warning that a compromised agent could click phishing links or be hijacked, and recommending read-only access rather than write access for this kind of setup. Kevin also uses a suspected (unconfirmed) JP Morgan, Mastercard, and Visa breach traced to a hacked third-party AWS vendor connector — reportedly exposing names and emails but not card data — to argue that viewers should disconnect bank accounts from any linked app or service, such as Rocket Money, that they no longer actively use.\n\nOn the economy, Kevin argues that despite the current stock market turmoil, the world is improving overall through AI-driven gains in areas like aviation safety and cancer treatment, even if progress feels like two steps forward and one step back. Jack and Graham note a split they see across many businesses right now: their personal portfolios are hurting in the downturn, yet their company's productivity is higher than it has ever been because of AI adoption, with the financial upside not yet showing in earnings since gains may already be priced in ahead of a correction. Kevin estimates that people actively building with tools like Claude and AI agents — himself and this audience included — are in the \"top 5%\" of adopters, while roughly 95% of law firms, accounting firms, and other professionals remain stuck in distrust dating back to 2023–2025 AI hallucination incidents (citing an attorney getting in trouble before a judge over fabricated AI citations); he predicts the real speculative \"bubble\" and market top will arrive once that remaining 95% finally catches on and adopts AI en masse.\n\nGraham closes with an unprompted, explicitly unsponsored verdict: Anthropic's Claude has transformed his business and personal life to a degree he compares only to the impact of the iPhone, citing that he personally cleared out 25,000 backlogged personal emails using Claude in about 30 minutes.",
+      "why_valuable": "Helps a business owner decide whether a dedicated Claude-based email/vetting agent is worth building for their own operations, with concrete inputs to weigh: a real running cost ($200/month), a self-reported value estimate (~$36,000/year) from retention-based guest/content forecasting, a security pattern for isolating such an agent (separate dedicated hardware, never logged into other accounts, read-only not write access), and a caution against giving any AI agent full autonomy to send emails on your behalf, plus a practical reminder to disconnect bank accounts from unused linked apps.",
+      "key_takeaways": [
+        "Jack built \"Greg,\" a Claude-based AI agent that costs $200/month, runs in a dedicated email account and the show's group chat, and independently vets podcast guest-booking applications against the hosts' own criteria before escalating strong fits for human review.",
+        "Graham estimates Greg's value at roughly $36,000/year (Jack says it could be more) because Greg has retention, views, and likes data across hundreds of past episodes and can instantly forecast how a prospective guest's angle will likely perform versus past comparable guests.",
+        "The hosts' rule for using AI agents: treat them as an extension of yourself, never a replacement, and never let one sign off or send emails with full autonomy on your behalf.",
+        "Greg runs on dedicated hardware bought specifically for it, with no logins to any other account or service, mirroring the security practice of buying a separate Mac Mini for \"claw bot\"-style agents instead of giving one full access to a personal computer; Kevin recommends read-only, not write, permissions for such setups.",
+        "Kevin cites a suspected (unconfirmed) JP Morgan/Mastercard/Visa data exposure traced to a hacked third-party AWS vendor connector — reportedly names/emails only, not card data — as a reason to disconnect bank accounts from any app or service (e.g., Rocket Money) no longer actively used.",
+        "Kevin argues people actively using tools like Claude are in the \"top 5%\" of AI adopters, while roughly 95% of law firms, accounting firms, and other professionals remain stuck in distrust from 2023–2025 AI hallucination incidents, including a court case where an attorney got in trouble for AI-fabricated citations.",
+        "Kevin's market call: the real speculative bubble and top will arrive once that remaining 95% of holdouts finally adopts AI en masse — that, he says, is the signal to sell.",
+        "Graham states, unsponsored, that Claude has changed his business and personal life to a degree matched only by the iPhone, citing that he personally cleared 25,000 backlogged personal emails with Claude in about 30 minutes."
+      ],
+      "chapters": [
+        {
+          "start_seconds": 0,
+          "timestamp": "0:00",
+          "title": "Graham Stephan's AI assistant Greg",
+          "description": "Graham and Jack reveal that Jack built a Claude-based AI agent, nicknamed Greg, that lives in its own dedicated email account and inside the Iced Coffee Hour group chat for $200 a month. Greg independently researches and vets incoming podcast guest applications against the hosts' own criteria, flagging only strong fits for a human to review, and can also add items to the calendar and recall past conversations. The hosts admit feeling some embarrassment about relying on AI this heavily, illustrated by a cringe-inducing airport story about a stranger loudly pitching his own 'AI booking agent,' before Kevin frames the right approach as using AI to extend yourself rather than replace yourself, and never letting it sign off emails with full autonomy.",
+          "source": "creator"
+        },
+        {
+          "start_seconds": 344,
+          "timestamp": "5:44",
+          "title": "Why you should disconnect your bank from apps",
+          "description": "Kevin pivots to a security tip for the audience: go into your bank account and disconnect it from any third-party app or service, such as Rocket Money, that you logged into once years ago and no longer actively use, because those connections keep harvesting your data indefinitely. He motivates this with a suspected, not yet confirmed, breach in which JP Morgan, Mastercard, and Visa may have been exposed through a hacked AWS account belonging to a third-party vendor connector, reportedly leaking only names and emails rather than card details. Graham then explains that Greg runs on separate dedicated hardware bought specifically for the agent, with no logins to any other account, and Kevin generalizes this into a rule: anyone running an always-on AI agent should buy it its own restored hardware and restrict it to read-only access, never write access, to avoid a compromised agent clicking phishing links or being hijacked.",
+          "source": "creator"
+        },
+        {
+          "start_seconds": 481,
+          "timestamp": "8:01",
+          "title": "Is AI making the world better?",
+          "description": "In a brief exchange, Kevin pushes back on the narrative that AI is making the world worse, acknowledging that it is hard to feel optimistic while markets are crashing but arguing that the broader improvements AI is driving, in areas such as aviation safety and cancer treatments, mean real progress is happening even if it feels like two steps forward and one step back. He frames his overall stance as being optimistic about trade, America, and investing in the country's continued technological advancement despite short-term financial pain. This sets up the following segment's deeper discussion of why that optimism is not yet reflected in company earnings or stock prices.",
+          "source": "creator"
+        },
+        {
+          "start_seconds": 506,
+          "timestamp": "8:26",
+          "title": "Why AI productivity isn't showing up in earnings",
+          "description": "Jack observes that his personal finances are hurting in the current stock market downturn even though the Iced Coffee Hour's business productivity has never been higher, a contradiction Kevin says is common across businesses adopting Claude and AI agents whose productivity gains simply have not yet shown up financially since they may already be priced into valuations ahead of a correction. After a sponsored break for the AI personal-finance tool Silvia, Kevin argues that people actively building with AI, including this show's audience, sit in the 'top 5%' of adopters, while roughly 95% of law firms, accounting firms, engineers, and other professionals remain distrustful since 2023–2025, when hallucinations caused real harm, including a court case where an attorney was sanctioned for AI-fabricated citations. His market call is that the genuine speculative bubble and top will hit once that remaining 95% finally catches on and adopts AI en masse, which he says is the actual signal to sell.",
+          "source": "creator"
+        },
+        {
+          "start_seconds": 718,
+          "timestamp": "11:58",
+          "title": "How Claude is transforming their business",
+          "description": "Graham closes the clip with a direct, explicitly unsponsored verdict on Anthropic's Claude, stating it has transformed both his business and personal life to a degree he can only compare to the impact of the iPhone, and that he finds it baffling more companies are not using it this aggressively. As concrete proof rather than abstract praise, he says he personally cleared out a backlog of 25,000 personal emails using Claude in roughly 30 minutes, a result that lands as the episode's punchline when Kevin jokes about what kind of inbox generates that volume.",
+          "source": "generated"
+        }
+      ],
+      "first_detected_at": "2026-11-29T06:00:54+02:00",
+      "summarized_at": "2026-11-29T06:03:52+02:00"
+    },
     {
       "id": "_rUMZwo_bY0",
       "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
