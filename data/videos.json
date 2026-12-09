@@ -1,5 +1,295 @@
 [
   {
+    "id": "_9viSgy23N8",
+    "title": "The BEST Facebook Ad Campaign Structure For 2027 (New Data)",
+    "channel": "Ben Heath",
+    "upload_date": "2026-12-08",
+    "duration_seconds": 1347,
+    "thumbnail": "https://i.ytimg.com/vi/_9viSgy23N8/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=_9viSgy23N8",
+    "description": "👉 Check out my new Meta Ads course & community with weekly live Q&As with me: https://www.skool.com/benheath/about\n\n👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency\n\n10% off Hyros for the first 20 people - get better Meta ad results with improved data accuracy: http://hyros.com/ben\n\nGetting your Facebook ad campaign structure right is incredibly important. In this video I show you how to do just that. Including new data that gives us a new formula for calculating the maximum number of Facebook ad sets your ad account can operate with. Once you've watched this video you'll know exactly how to structure your Meta ad campaigns.\n\nIf you’re new here — I’m Ben Heath.\n\nI run Heath Media, a marketing agency that helps businesses scale using Meta Ads (Facebook & Instagram).\n\nWe offer done-for-you advertising services, coaching, and training — all focused on one thing: driving real, measurable results.\n\nOver the past 12+ years, we’ve:\n• Spent $300M+ on ad campaigns\n• Generated $1.2B+ in revenue\n• Worked with 5,000+ businesses worldwide\n• Helped millions of marketers and entrepreneurs improve their advertising\n\nIf you want to get better results from Facebook & Instagram ads, this channel will show you how — from setup to scaling.\n\nSubscribe and check out more here:\n👉 https://www.youtube.com/@BenHeath\n\nDISCLOSURE\nThis content is for educational purposes only and does not guarantee results. Always assess your own marketing strategy and risk tolerance before making decisions.",
+    "summary": "Ben Heath, who says he has spent more than $300 million across 13 years of Meta ads, argues campaign structure determines whether Meta's optimization engine can work properly, since the algorithm needs roughly 50 conversions of the specific optimization event per week in an adset before it can fully test variables like placement, time of day and audience segment. He gives a direct formula: weekly ad budget divided by average cost per conversion, divided by 50, equals the maximum recommended number of live adsets; in his own worked examples a $1,000-weekly budget at $20 per conversion supports exactly one adset, while $4,000 a week at $40 per conversion still supports only two, meaning, he says, that most advertisers today are running far more adsets than the math justifies.\n\nHe extends the same logic to campaign count, recommending one campaign per offer or product range, and advising advertisers to pick only their single best-converting offer to start rather than trying to advertise an entire catalogue, because spreading a modest budget across many campaigns starves each adset of the volume Meta needs. Only once a business scales its budget enough for the formula itself to justify more adsets — he uses a $1,000-to-$3,000-per-week example that unlocks a third adset — does he recommend opening new campaigns for additional offers.\n\nHe allows for separate testing adsets once a business already has a strongly converting adset (he cites an example generating 200 conversions a week), so new creative gets guaranteed budget without risking the performing adset's delivery, but he argues against splitting adsets by location or city even though personalized messaging has upside, because fragmenting the data costs more in lost optimization than it gains in relevance. Inside each surviving adset he recommends 20 or more individual ads, each with a single creative rather than bundled images or videos, because Meta's post-\"Andromeda\" personalized delivery can match a creative that only spends on 3% of an audience to exactly the people who respond to it.\n\nHe flags that experienced advertisers often resist this consolidated structure because they are used to older, pre-personalization-era best practice, and tells them the optimization gain from following the current algorithm is larger than they assume. His one acknowledged downside is that newly introduced ads can go unfunded inside an established adset, a problem he says a newer Meta feature, covered in a separate video he points viewers to, can solve by guaranteeing spend on new ads without disturbing an adset's existing delivery. The video also carries two paid promotions: his own School community (weekly Q&A calls, 120-plus trainings, a rising price locked in by joining now) and a sponsored pitch for Hyros, an attribution tool he says recovers the 20-40% of conversion data typically blocked from Meta and can raise ad ROI by roughly 15-20%, backed by a guarantee or no payment.",
+    "why_valuable": "Gives Meta/Facebook advertisers and the agencies managing their accounts a concrete, numbers-based way to decide how many adsets and campaigns they should actually be running (weekly budget ÷ cost-per-conversion ÷ 50) instead of guessing or copying rigid rules like a fixed ad count per adset — useful for diagnosing an over-fragmented ad account and deciding when, not just whether, to add a second campaign, a testing adset, or more ad creative.",
+    "key_takeaways": [
+      "The maximum recommended number of live adsets = (weekly ad budget ÷ average cost per conversion) ÷ 50; a $1,000/week budget at $20 per conversion caps out at 1 adset, and even a $4,000/week budget at $40 per conversion caps out at just 2.",
+      "Meta's optimization works best once an adset hits roughly 50+ conversions per week of the exact event it is optimizing for (e.g. purchases on a sales campaign); related events like add-to-carts do not count toward that total.",
+      "Heath recommends one campaign per offer or product range, not per product, and advises advertisers with limited budget to advertise only their single best-converting offer first rather than spreading spend across a whole catalogue.",
+      "Inside a surviving adset he recommends 20+ ads, each with a single creative rather than bundled images/videos, mixing formats (statics, carousels, UGC, founder-led, animated) because Meta's post-Andromeda personalized delivery can match niche-performing creative to the small audience slice that responds to it, even when Meta spends almost nothing on some of them.",
+      "He accepts a separate testing adset only once an existing adset is already converting at scale (his example: around 200 conversions a week), but argues against splitting adsets by city or country even though localized messaging has upside, because the lost data consolidation outweighs the targeting benefit.",
+      "A sponsored segment for Hyros claims Meta ad tracking misses 20-40% of conversion data due to blocking, and that fixing attribution with Hyros typically raises ad ROI by about 15-20% with a guarantee or no payment — a third-party marketing claim relayed by Heath, not his own tested result."
+    ],
+    "chapters": [
+      {
+        "start_seconds": 0,
+        "timestamp": "0:00",
+        "title": "Why Campaign Structure Determines Results",
+        "description": "Ben Heath opens by stating that campaign structure is the difference between a profitable, scalable account and one that flops, citing his own 13 years and more than $300 million in managed ad spend as the basis for the claim. He explains that Meta's algorithm tests dozens of variables, such as time of day, placement and audience segment, but can only do this properly when an adset has enough data, and that Meta ideally wants at least roughly 50 conversions of the exact optimization event per week before it can fully optimize delivery.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 167,
+        "timestamp": "2:47",
+        "title": "The New Adset Formula And Worked Math",
+        "description": "Heath gives the formula directly: divide your weekly ad budget by your average cost per conversion, then divide that result by 50, which tells you the maximum number of adsets your account should run. Worked through two examples, a $1,000-a-week account at a $20 cost per conversion comes out to exactly one adset, while a $4,000-a-week account at $40 per conversion still only supports two, and he advises rounding any fractional result down to one rather than up.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 359,
+        "timestamp": "5:59",
+        "title": "How Many Campaigns You Actually Need",
+        "description": "He shifts to campaign count, recommending one campaign per offer or product range rather than one per individual product, and warns that advertising everything at once spreads budget too thin to hit the conversion threshold in any single adset. His advice is to advertise only the single most profitable offer first, get it performing well in one campaign and adset, then scale the budget until the formula itself justifies adding a second campaign and adset, using a $1,000-to-$3,000 scaling example to show how the math unlocks a third adset.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 562,
+        "timestamp": "9:22",
+        "title": "When To Add Testing Or Location Adsets",
+        "description": "For businesses with more conversion volume and budget than products to advertise, Heath says a separate testing adset is acceptable because it forces budget onto new creative without disrupting the delivery of an already-converting adset, citing an example generating around 200 conversions a week. He also addresses splitting adsets by location or city, arguing that even though personalized messaging has upside, he still recommends against it whenever the formula says you cannot support more adsets, because losing data consolidation costs more than the targeted creative gains.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 728,
+        "timestamp": "12:08",
+        "title": "Meta Ads Academy Membership Pitch",
+        "description": "Heath pitches his paid School community, the Ben Heath Meta Ads Academy, where he runs weekly live Q&A calls, personally answers every member post, and offers more than 120 exclusive trainings; he notes the price is about to rise but members who join now lock in the current rate. He frames the community as the place to get the adset formula applied personally to a specific business's numbers, since the ideal adset count he has seen range from as low as one to as high as fifteen depending on circumstances.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 790,
+        "timestamp": "13:10",
+        "title": "How Many Ads Belong In Each Adset",
+        "description": "Moving to ad volume, Heath says not to worry when Meta spends little or no budget on some ads inside a 20-plus-ad adset, because post-Andromeda personalized delivery means an ad reaching just 3% of the audience can still be the best performer for that slice and is worth keeping rather than cutting. He recommends one creative per ad rather than bundling multiple images or videos together, mixing formats such as statics, carousels, UGC, founder-led and animated video so Meta can match ad style to viewer preference, and midway through runs a Hyros sponsorship segment claiming the attribution tool recovers the 20-40% of conversion data typically blocked from Meta and can lift ad ROI by roughly 15-20%.",
+        "source": "generated"
+      },
+      {
+        "start_seconds": 1189,
+        "timestamp": "19:49",
+        "title": "Why This Structure Beats Fragmentation",
+        "description": "Heath closes by arguing the appeal of this structure is its simplicity: one campaign and one adset per profitable offer, with as many good ads as possible, scaling outward only once that is working rather than spreading effort across many mediocre campaigns. He adds a note for experienced advertisers who resist the model because they are used to more manual control from before Meta's personalization era, telling them the algorithm's impact is bigger than they assume, and teases a follow-up video about a newer feature that can guarantee new ads get spend without disrupting an already-optimized adset.",
+        "source": "generated"
+      }
+    ],
+    "first_detected_at": "2026-12-09T12:00:55+02:00",
+    "summarized_at": "2026-12-09T12:09:38+02:00"
+  },
+  {
+    "id": "g019p6TKQEk",
+    "title": "Playbook: Profit from Open Source",
+    "channel": "The Next New Thing",
+    "upload_date": "2026-12-08",
+    "duration_seconds": 1280,
+    "thumbnail": "https://i.ytimg.com/vi/g019p6TKQEk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=g019p6TKQEk",
+    "description": "Link to Resources: https://thenextnewthing.ai/my-resources\nPresented by Zapier: https://zapier.com/\nElie Steinbock explains how to turn open-source software into a profitable SaaS business.\n\nAndrew Warner talks with Elie Steinbock, creator of Inbox Zero and Rakazo, about building an open-source alternative to GrokBot in just 24 hours and growing it to $7K in monthly recurring revenue. They break down how open-source communities contribute to product development, how to monetize hosted versions, choosing the right license, finding promising product ideas, and converting users into paying customers.\n\nLinks Featured:\n\nInbox Zero Website: https://www.getinboxzero.com/\nGitHub: https://github.com/elie222/inbox-zero\n\nRakazo GitHub: https://github.com/elie222/rakazo\n\nBot Directory GitHub: https://github.com/elie222/botdirectory.ai\n\nLearn From Open Source GitHub: https://github.com/elie222/learn-from-open-source\n\n00:00 – Build an open-source business\n00:27 – Rakazo reaches $7K MRR\n01:39 – Building with AI in 24 hours\n02:06 – Why users pay for open source\n02:33 – Inbox Zero’s $25K monthly revenue\n03:18 – Open-source SaaS success stories\n04:12 – Community-built features\n06:45 – Finding profitable project ideas\n08:15 – Open source as a growth engine\n10:48 – The story behind Rakazo’s name\n12:09 – Turning GitHub users into customers\n14:06 – Choosing the right open-source license\n16:03 – Which projects should be open source?\n18:18 – AI models used to build Rakazo\n18:54 – The seven-day free trial strategy\n20:24 – The open-source business playbook\n\n👉 Media/Sponsorship Inquiries: https://thenextnewthing.ai/l/sponsor\n\n👉 Join us: https://thenextnewthing.ai/",
+    "summary": "Andrew Warner interviews Elie Steinbock, who built Rakazo as a free, open-source alternative to the newly launched \"Grokbot\" within 24 hours, using AI coding tools to write essentially all of the code; two months after the open repo went public, and about five weeks after turning on a paid hosted tier, Rakazo is nearing 400 active subscribers and roughly $7,000 in monthly recurring revenue, with Steinbock saying he regrets not monetizing sooner.\n\nHe argues people still pay for a tool whose code is free because self-hosting isn't actually free: it costs money and time to run servers, maintain a database and keep the installation secure, so a hosted version removes that burden. The same model already works at larger scale for his older product Inbox Zero, an open-source email tool running about three years that he says now does roughly $25,000 a month, including some contracts above $10,000/month, across a few hundred small customers.\n\nSteinbock credits unpaid contributors, he says he doesn't personally know most of Rakazo's roughly 300 of them, for building features he wouldn't have prioritized himself, including a togglable Kanban-style ticket board, a tool for importing existing agent setups from Grokbot, and an AI-generated custom-dashboard feature built by a 17-year-old contributor from India. He points to other projects following the same \"build the open alternative to a hot paid product\" pattern: Cal.com (a Calendly alternative that reached roughly $7-8M ARR before later going closed-source), Postiz (a Buffer alternative), Papermark (a Docsend alternative) and a Loom alternative run by a solo developer with about 100,000 monthly active users.\n\nOn licensing, he contrasts Inbox Zero's modified AGPLv3, which forces forks to stay open and requires companies above five employees to pay, with Rakazo's fully permissive Apache 2.0, chosen specifically to maximize contributions and GitHub stars. He recommends AGPLv3 as a generally safe default but says niche vertical tools, such as software built only for realtors, gain little from being open source because that audience doesn't browse GitHub, whereas broadly-needed categories like calendars, Buffer-style schedulers and Loom-style recorders benefit most.\n\nFor monetization, he says he adopted a tactic from Postiz about two years ago: charging immediately with a short seven-day free trial that auto-bills, rather than offering an indefinite free tier, which he and other SaaS founders he has spoken with say reliably increases revenue versus hoping free users self-upgrade later, though VC-backed companies optimizing purely for growth might still choose to give more away for free. The episode closes with Warner's four-step recap of the playbook, build the free alternative fast while a comparable paid product is hot, choose a permissive license to encourage contribution, link the open repo prominently back to a hosted paid offering, and keep accumulating GitHub stars for ongoing visibility, which Steinbock confirms as accurate.",
+    "why_valuable": "Gives indie developers and small SaaS builders a concrete, numbers-backed playbook, not just a motivational pitch, for turning a cloned open-source product into recurring revenue: real MRR figures ($7K and $25K/month), a specific licensing choice (permissive Apache 2.0 versus modified AGPLv3) and a specific monetization tactic (immediate-charge seven-day trial) that founders deciding whether to open-source a side project can copy or adapt.",
+    "key_takeaways": [
+      "Elie Steinbock built Rakazo, an open-source alternative to the newly launched \"Grokbot\", using AI coding tools in about 24 hours; two months after the repo went public and roughly five weeks after turning on paid hosting, it is near 400 active subscribers and about $7,000 MRR.",
+      "His older open-source product, Inbox Zero (about 3 years old), now generates roughly $25,000/month, including contracts above $10,000/month, across a few hundred small customers — evidence the \"pay for hosting, not the code\" model scales.",
+      "Rakazo uses a fully permissive Apache 2.0 license to maximize contributions and stars; Inbox Zero uses a modified AGPLv3 that forces forks to stay open and requires teams above five people to pay — he recommends AGPLv3 as a generally safe default license.",
+      "Unpaid contributors (he doesn't personally know most of Rakazo's roughly 300) built features he hadn't planned, including a togglable Kanban ticket board, a Grokbot-to-Rakazo agent-import tool, and an AI-built custom dashboard feature from a 17-year-old contributor in India.",
+      "His monetization tactic, borrowed from Postiz about two years ago: charge immediately with a short seven-day free trial rather than an open-ended free tier, which he says increases revenue faster than waiting for free users to self-upgrade.",
+      "He says open-sourcing works best for broadly-needed categories (calendars, Buffer-style schedulers, Loom-style screen recorders) where it drives GitHub stars and search traffic, but adds little value for niche vertical tools like realtor-specific software because that audience doesn't browse GitHub.",
+      "Named examples of the same pattern: Cal.com (open-source Calendly alternative, said to have reached roughly $7-8M ARR before later going closed-source), Postiz (Buffer alternative, said to have grown from about $250K to $6M ARR within roughly a year), Papermark (Docsend alternative, roughly $4M ARR) and a Loom alternative run solo with about 100,000 monthly active users."
+    ],
+    "chapters": [
+      {
+        "start_seconds": 0,
+        "timestamp": "0:00",
+        "title": "Build an open-source business",
+        "description": "Andrew Warner opens by framing the episode's promise: people are making real money building open-source software, and he is about to have Elie Steinbock lay out the full playbook. He introduces Steinbock's project Rakazo, built as a free, open-source alternative within 24 hours of a comparable paid product launching, noting upfront that people still pay Steinbock to use his hosted version even though the code is free on GitHub.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 27,
+        "timestamp": "0:27",
+        "title": "Rakazo reaches $7K MRR",
+        "description": "Steinbock walks through Rakazo's numbers: the paid platform launched about a month before this recording and is already nearing 400 active subscribers, generating roughly $7,000 in monthly recurring revenue. He explains the open-source repo itself started three to four months earlier, the day after the comparable paid product went live, and admits he should have turned on monetization sooner since growth has been strong since he did.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 99,
+        "timestamp": "1:39",
+        "title": "Building with AI in 24 hours",
+        "description": "Asked how much of Rakazo was agentically built rather than hand-coded, Steinbock says basically 100% of it was, and points to a separate video on his own channel that walks through the actual build process. He notes that video also covers practical tips for verifying that an AI coding tool is genuinely doing good work on a project rather than just producing something that looks finished.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 126,
+        "timestamp": "2:06",
+        "title": "Why users pay for open source",
+        "description": "Steinbock answers the obvious objection, if the code is free on GitHub, why would anyone pay, by explaining that self-hosting is never actually free: you still have to rent and maintain servers, manage a database, and keep the install patched and secure. A hosted, paid version removes all of that operational burden, which is the real product being sold rather than the code itself.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 153,
+        "timestamp": "2:33",
+        "title": "Inbox Zero's $25K monthly revenue",
+        "description": "Warner reveals that Steinbock's earlier open-source product, the email tool Inbox Zero, has never had its revenue discussed publicly before, and Steinbock shares that it now does about $25,000 a month in total, including some individual contracts above $10,000 a month, spread across a few hundred small customers. He notes Inbox Zero started around three years ago, so it is both further along and considerably older than Rakazo.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 198,
+        "timestamp": "3:18",
+        "title": "Open-source SaaS success stories",
+        "description": "The pair run through other paid-for open-source products as proof the model generalizes: Papermark at roughly $4 million ARR, Postscript-style tool Postiz at around $6 million, and Cal.com at roughly $12 million while competing with Calendly. Warner observes that customers keep paying for these because they do not want the hassle of hosting equivalents like their own Calendly themselves, which Steinbock agrees is exactly the pitch.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 252,
+        "timestamp": "4:12",
+        "title": "Community-built features",
+        "description": "Steinbock credits unpaid contributors, among roughly 300 total and most of whom he has never met, for adding features he would not have prioritized himself: a togglable Kanban-style ticket board for managing agent tasks, a tool (built by a contributor named Raphael) for importing existing agent setups from the rival product, and an AI-generated custom-dashboard \"pages\" feature built by a 17-year-old contributor named RJ based in India. He says each of these filled real demand he simply did not have time to build himself.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 405,
+        "timestamp": "6:45",
+        "title": "Finding profitable project ideas",
+        "description": "Asked how to pick a good open-source project idea, Steinbock describes a repeatable pattern: take an established, well-known paid product and build the open-source alternative to it. He cites Cal.com as the open-source Calendly alternative that grew to roughly seven or eight million dollars in ARR before later going closed-source, plus Postiz as a Buffer alternative, Papermark as a Docsend alternative, and a Loom alternative reportedly run by a single developer with around 100,000 monthly active users.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 495,
+        "timestamp": "8:15",
+        "title": "Open source as a growth engine",
+        "description": "Beyond code contributions, Steinbock explains open source generates its own PR and attention: Rakazo is explicitly riding the hype of the product it clones, and he cites Postiz's creator growing from around $250,000 to roughly $6 million in annual recurring revenue within about a year, partly by benefiting from the broader \"agentic\" boom and tools that began welcoming AI agents. He also points to grassroots TikTok, X and Reddit posts about free alternatives driving real traffic, noting Rakazo currently ranks first in a relevant subreddit's recommendations.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 648,
+        "timestamp": "10:48",
+        "title": "The story behind Rakazo's name",
+        "description": "Warner needles Steinbock about the name Rakazo, which breaks from his earlier, more literal product names like Inbox Zero. Steinbock explains it comes from the Hebrew word \"rakaz,\" meaning coordinator, with an \"o\" added at the end mostly because he wanted something uniquely brandable, and says that despite some feedback urging a rename, the name has already stuck too firmly within its community to change.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 729,
+        "timestamp": "12:09",
+        "title": "Turning GitHub users into customers",
+        "description": "They examine how Rakazo's GitHub repo funnels visitors toward download links for web, desktop and iPhone versions that all ultimately point back to the paid hosted product, rather than the other way around. Steinbock notes most people who land on GitHub looking for a free alternative never attempt to self-host it; they trust it because it is open source and then simply click through to buy the hosted version instead.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 846,
+        "timestamp": "14:06",
+        "title": "Choosing the right open-source license",
+        "description": "Steinbock explains Inbox Zero runs a modified AGPLv3 license, which requires anyone forking the code to keep their fork open too, with an added clause that teams above five people must pay for a commercial license rather than self-host for free. Rakazo, by contrast, uses a fully permissive Apache 2.0 license specifically chosen to maximize contributions and growth, since restrictive licenses can discourage people from contributing in the first place.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 963,
+        "timestamp": "16:03",
+        "title": "Which projects should be open source?",
+        "description": "He recommends AGPLv3 as a generally safe license choice for most projects, but cautions that very niche, vertical business tools, such as a CRM built only for realtors, gain little from being open source because that audience simply is not browsing GitHub or starring repos. The pattern he sees working is broad, horizontal software that almost anyone could use, calendars, Buffer-style social schedulers, and Loom-style screen recorders among them.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1098,
+        "timestamp": "18:18",
+        "title": "AI models used to build Rakazo",
+        "description": "Steinbock says the first version of Rakazo was planned using GPT-5.6 and then actually built with Grok 4.6, which happened to launch the same day and gave him a convenient opportunity to test it. He adds that the exact model matters less than people assume since today's strongest models, including Opus 5.5 and others he names like Fable and Neon, are all capable enough to build software like this.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1134,
+        "timestamp": "18:54",
+        "title": "The seven-day free trial strategy",
+        "description": "Asked about the onboarding flow that charges immediately after a seven-day free trial rather than offering an open-ended free tier, Steinbock says he adopted this approach from Postiz about two years ago after testing it himself on Inbox Zero and seeing it outperform a traditional free trial. He reports consistently better revenue from committing serious buyers immediately rather than hoping casual free users eventually upgrade, while noting VC-backed companies chasing maximum growth might still prefer giving more away for free.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1224,
+        "timestamp": "20:24",
+        "title": "The open-source business playbook",
+        "description": "Warner closes by reciting back a four-point summary of the playbook: build a free version of something hot and paid as quickly as possible (24 hours, in Steinbock's case), choose a permissive license to attract contributors, link prominently back to the hosted paid version to convert visitors, and keep accumulating GitHub stars to sustain attention. Steinbock confirms the summary is accurate before Warner teases a follow-up video covering additional repos in the same vein.",
+        "source": "creator"
+      }
+    ],
+    "first_detected_at": "2026-12-09T12:00:55+02:00",
+    "summarized_at": "2026-12-09T12:09:38+02:00"
+  },
+  {
+    "id": "7DuqiSJj5kA",
+    "title": "Nano Banana 3 Just Changed Claude Web Design Forever",
+    "channel": "Nate Herk | AI Automation",
+    "upload_date": "2026-12-09",
+    "duration_seconds": 579,
+    "thumbnail": "https://i.ytimg.com/vi/7DuqiSJj5kA/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+    "description": "FREE scrollcraft design skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=857e9cc74b664f44a0751aaca905bcc3&el=nano3-websites&hcategory=youtube-videos&utm_campaign=free-group\nFREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=nano3-websites&sl=yt_nano3-websites\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=nano3-websites&hcategory=youtube-videos&utm_campaign=plus-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nNano Banana 3, Google's new image model, splits one photo into separate layers and keeps a product consistent across every angle, and I paired it with Claude Code and my Scrollcraft skill to build layered scroll websites. You'll see the demo sites, how to connect your Google AI Studio API key, and how to keep AI product shots true to your product.\n\nSponsorship Inquiries:\n📧 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Intro\n0:20 What Nano Banana 3 Does\n1:41 Claude Code + Scrollcraft\n2:22 Layers and Depth\n3:10 Connecting the API Key\n5:44 Product Consistency\n7:03 Building With Scrollcraft\n8:50 What to Watch Out For",
+    "summary": "Nate Herk demonstrates building \"layered scroll\" websites, pages where background, subject and text move independently and change color on scroll, using Google's new image model, Nano Banana 3, which he says can deconstruct a single photo into separate, isolatable layers (splitting a frog from surrounding mushrooms, or a person from their dress and background) rather than requiring manual masking in a photo editor; he shows it running inside Google AI Studio and says it can output up to 8K resolution.\n\nThe build process he demonstrates has just two moving parts: a Google AI Studio API key dropped into a project's .env file so Claude Code can call Nano Banana 3 directly, and his own free \"Scrollcraft\" skill, distributed through his Skool community's AI-skills classroom, which encodes the layering, scroll-driven animation, typography and depth choices so Claude Code can generate full hero pages, including a mobile-responsiveness pass, from a single instruction like \"use Nano Banana 3, impress me.\"\n\nHe also demos product-photo consistency, feeding the model three rough phone photos of a physical trophy, and separately of headphones, and getting back studio-quality, angle-consistent shots he says are reusable for ads, UGC-style creative and product pages, without the face or detail degradation he says he normally sees across repeated AI image generations of the same subject. His caveat is that the model is not free, and still requires applied taste: users must verify AI-enhanced product shots still represent the real product, since output that looks like low-effort \"slop\" costs trust and conversions rather than acting as a safe drop-in replacement for a designer or photographer.",
+    "why_valuable": "Gives developers and agencies evaluating AI website-builder workflows a concrete recipe, a Google AI Studio API key wired into Claude Code plus a named, obtainable skill (Scrollcraft), for producing layered, depth-animated marketing sites and consistent product photography from a single reference image, useful for deciding whether to adopt Nano Banana 3 for client sites now versus sticking with manual photo editing and templated website builders.",
+    "key_takeaways": [
+      "Nano Banana 3 (Google's new image model, used via Google AI Studio) can deconstruct one photo into separate, independently editable layers, for example splitting a frog from surrounding mushrooms, or isolating a hat, person, grass or background, rather than requiring manual masking.",
+      "Herk pairs the model with Claude Code by adding a Google AI Studio API key to the project's .env file; from there, Claude Code calls the model directly to build and test full hero pages, including a mobile-responsiveness pass, from one instruction.",
+      "His free \"Scrollcraft\" skill, available in his Skool community's AI-skills classroom, encodes the layering, scroll-driven animation and typography choices seen in the demo sites, including parallax depth, text passing behind subjects, and color or lighting changes on isolated layers.",
+      "He demonstrates product-shot consistency by feeding the model just three rough phone photos of a trophy or of headphones and getting back studio-quality, angle-consistent images he says are reusable for ads and UGC-style creative, contrasting it with the face/detail degradation he usually sees across repeated AI image generations.",
+      "He states the model can generate images up to 8K resolution and says it is not the cheapest option available, but argues it is worth the cost for brand assets that can be reused across a site.",
+      "His stated caution: AI-enhanced product shots still need a human applying taste and checking they represent the real product, because output that looks like low-effort slop costs trust and conversions rather than acting as a safe drop-in replacement."
+    ],
+    "chapters": [
+      {
+        "start_seconds": 0,
+        "timestamp": "0:00",
+        "title": "Intro",
+        "description": "Nate Herk opens by previewing three styles of demo websites built with dynamic layering, scenes with depth and shifting colors, and a site featuring a consistent character shown in different outfits throughout. He credits all of it to Google's newly released image model, Nano Banana 3, framing the rest of the video as a walkthrough of exactly how these effects are produced.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 20,
+        "timestamp": "0:20",
+        "title": "What Nano Banana 3 Does",
+        "description": "Herk shows Nano Banana 3 isolating individual elements inside a single image, such as separating mushrooms from a frog or swapping just the frog's material, and expanding a photo into distinct layers he can manipulate independently, including the hat, the person, the grass and the background. In Google AI Studio he demonstrates \"unstacking\" a photo from the Louvre into layers to remove background people without altering his own face or body, and generates many thumbnail variations from one reference image that stay visually consistent rather than degrading, which he says normally happens with repeated AI image generation.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 101,
+        "timestamp": "1:41",
+        "title": "Claude Code + Scrollcraft",
+        "description": "He explains the entire workflow boils down to giving Claude Code a Google AI Studio API key so it can call Nano Banana 3 directly, paired with his own free \"Scrollcraft\" skill. Scrollcraft, available in the AI-skills classroom of his free Skool community, packages all the layering, depth and scroll-animation logic needed to build sites like the ones shown earlier in the video.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 142,
+        "timestamp": "2:22",
+        "title": "Layers and Depth",
+        "description": "Herk walks through splitting a single photo into separate elements, rocks, a woman in a dress, and a background, that then move on independent planes as the page scrolls, with text passing visibly behind the subject rather than simply overlaying it. He highlights a zoom-driven example where mountains, rocks and grass shift together while isolated elements change color, such as lights appearing to turn on inside a house, to produce what he calls a premium, clean feel.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 190,
+        "timestamp": "3:10",
+        "title": "Connecting the API Key",
+        "description": "He gives the concrete setup steps: create a Google AI Studio account, open settings, generate an API key, optionally add billing to unlock the paid tier, then tell Claude Code to add a placeholder for it inside the project's .env file and paste the key in. Once connected, he shows Claude Code generating and testing complete hero pages, including a check that animations still work correctly on mobile, from there, folding in a mid-roll plug for a separate free \"first AI client\" resource from his Skool community.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 344,
+        "timestamp": "5:44",
+        "title": "Product Consistency",
+        "description": "Herk feeds Nano Banana 3 three ordinary phone photos of a physical trophy from an \"Agentic Arena\" event and gets back a simple site with studio-quality, consistent product images despite the mediocre source material; he repeats the demo with a pair of headphones to the same effect. He argues this unlocks reusable product photography, for different colorways and angles, and even ad or UGC-style creative, without needing new photoshoots each time.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 423,
+        "timestamp": "7:03",
+        "title": "Building With Scrollcraft",
+        "description": "He shows Scrollcraft automatically baking in scroll-driven animations, layering and typography choices from a loose instruction like \"use ScrollCraft, use Nano Banana 3, and impress me,\" without him setting detailed creative direction himself. He traces the skill back to his own AI Automation Society website, built with layered trees, mountains and a laptop graphic, which he says is the project that originally pushed him to formalize Scrollcraft as a reusable skill.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 530,
+        "timestamp": "8:50",
+        "title": "What to Watch Out For",
+        "description": "Herk cautions that Nano Banana 3 is not the cheapest model available and still requires a human applying taste, especially when verifying that AI-enhanced product shots, such as an image upscaled or given a different angle or lighting, still accurately represent the real product. He warns that output that looks like low-effort \"slop\" costs a site's trust and conversions, then closes by pointing out small polish touches, like a hover animation revealing extra layers on product cans, that Scrollcraft adds automatically.",
+        "source": "creator"
+      }
+    ],
+    "first_detected_at": "2026-12-09T12:00:55+02:00",
+    "summarized_at": "2026-12-09T12:09:38+02:00"
+  },
+  {
     "id": "qiBo8qJhzMM",
     "title": "I Tested the New 'Rust' Blender vs GPT-6.2 & Claude 5.2 Forma 3D Modelling",
     "channel": "UnderJim",
