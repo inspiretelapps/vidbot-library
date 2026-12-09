@@ -1,5 +1,288 @@
 [
   {
+    "id": "qiBo8qJhzMM",
+    "title": "I Tested the New 'Rust' Blender vs GPT-6.2 & Claude 5.2 Forma 3D Modelling",
+    "channel": "UnderJim",
+    "upload_date": "20261204",
+    "duration_seconds": 1175,
+    "thumbnail": "https://i.ytimg.com/vi/qiBo8qJhzMM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=qiBo8qJhzMM",
+    "description": "Forma a.k.a Blender in Rust claims to be significantly faster, but does it hold up? We test this 77x performance boost on 3D character generation.\n\nThis video evaluates whether rewriting core tools in Rust actually creates a lighter, more efficient experience for 3D artists. By feeding a cartoon avatar into various AI models, we measure the speed improvements and output quality compared to standard software builds. We also compare the results from different AI platforms like Gemini and Claude to see how they handle 3D character generation tasks.\n\nBeyond the raw benchmarks, we analyze if this version of Blender is ready for daily production workflows. We also look at how AI integration changes the traditional modeling pipeline, providing a clear look at whether this speed increase justifies a switch in your software stack.\n\nSubscribe for weekly technical breakdowns. How much does rendering speed impact your current 3D workflow?\n\nCHAPTERS\nJumping ahead to the models? You know the rules: subscribe while you're down here.\n0:00 77 times faster than Blender?\n1:22 The short answer\n1:44 What is Forma?\n3:13 What does Forma promise?\n4:12 How the test works\n5:07 Is Forma quicker?\n6:35 Did it work first time?\n7:43 The models: AIs on my own graphics card\n8:10 Gemma 4 12B\n8:46 Gemma 4 31B\n9:32 Gemini 4 Hydrogen\n10:04 Claude vs OpenAI\n10:15 Claude Haiku 5.5\n11:05 Claude Sonnet 5.5\n11:26 Claude Opus 5.5\n11:58 Claude Fable 5.2\n13:29 GPT-6.1 Terra\n14:20 GPT-6.2 Sol\n15:33 GPT-6.2 Astra\n16:31 Who takes the crown?\n17:45 Smooth or faceted, and 3D printing\n18:19 The cheapest decent me\n18:30 Quicker, or better? The verdict\n\nCONTEXT AND FACT CHECK\n• These are my own tests, run on 3 December 2026 on a Ryzen 9 5950X and an RTX 3080 Ti (12 GB) with Forma 0.4.2 and Blender 5.3. Forma 0.4.3 and 0.4.4 came out later that day; I haven't re-run the test with them.\n• Forma is brand new: it went public on GitHub on 2 December 2026, the day before I recorded, so expect it to change quickly.\n• 77 times is the makers' own figure for starting up, building a small part and saving it (16.9 ms against 1.3 seconds). I measured about 10 times (99 ms against 986 ms) with the npm build through Node.js on Windows.\n• The scores come from the test's own review step: an AI marked each model against my drawing on five things. They aren't my personal ratings.\n• The dollar figures are what the tokens cost at standard API prices on 3 December 2026. The runs themselves went through subscriptions and free tiers.\n• Forma's reliability figures come from six exact-size parts checked by measurement. Mine is a likeness score for one cartoon character, so both results can stand.\n• Forma's README puts its install at about 530 times smaller than Blender's. On my PC the two were about 1,175 times apart (1.0 GB against 0.86 MB).\n• Stars on GitHub: 3,300 then 3,600 while I recorded, about 4,300 that evening.\n\nSOURCES\nForma on GitHub: https://github.com/wrong-nebula/forma\nForma's extended benchmark report: https://github.com/wrong-nebula/forma/blob/main/docs/EXTENDED_BENCHMARK_REPORT.md\nForma on npm: https://www.npmjs.com/package/forma-3d\nBlender 5.3 downloads: https://download.blender.org/release/Blender5.3/\nClaude API prices: https://platform.claude.com/docs/en/about-claude/pricing\nOpenAI API prices: https://developers.openai.com/api/docs/pricing\nGemini API prices: https://ai.google.dev/gemini-api/docs/pricing\n\nCREDITS\nThe 3D models were built by the AIs named in the video, from my drawing, in my test. Forma and the pictures from its README: Wrong Nebula (GPL-3.0-or-later). Blender and its logo are trademarks of the Blender Foundation. Graphics card photo: NVIDIA. Other names and marks belong to their owners.\n\nWhich model was your favourite? And have you had a go with Forma, or with Blender and an AI, yourself? Tell me in the comments.\n\nSubscribe for more tech explained with cartoons: https://www.youtube.com/@UnderJim?sub_confirmation=1\n\nFollow UnderJim on X: https://x.com/UnderJimX\n\n#Blender #AI #UnderJim",
+    "summary": "**The claim vs. the measurement:** UnderJim sets out to test WrongNebula's viral claim that Forma, a Rust rewrite of Blender built for AI agents, is 77 times faster, 100 times lighter, and saves up to 15 times the tokens of Blender when generating 3D models. Running his own tests on a Ryzen 9 5950X with an RTX 3080 Ti, Forma 0.4.2, and Blender 5.3, he measures the engine-only speed gap at about 10 times (99ms vs 986ms) rather than 77 times, attributing the difference to his own npm/Node.js-on-Windows setup rather than the makers' environment. On install footprint, he finds an even bigger gap than Forma's own README claims: about 1,175 times smaller (0.86MB vs roughly 1GB) versus the README's stated ~530 times.\n\n**Methodology:** He builds a practical benchmark around his own cartoon avatar rather than the makers' simple geometric test parts, having 14 AI models (seven paid: Claude Haiku, Sonnet, Opus 5.5, Claude Fable 5.2, GPT-6.1 Terra, GPT-6.2 Sol and Astra; three free online including Gemma 4 and Gemini 4 Hydrogen; four small local models on his own GPU) each write code to build a riggable 3D likeness from a single reference drawing, scored by an AI adjudicator across five criteria. The run totaled 93 attempts, 43 finished models, and about $6 in API costs.\n\n**Speed and cost in practice:** The headline finding is that engine speed is not where most time goes: AI \"writing\" time made up roughly 85% of total generation time per attempt (14 seconds to nearly three minutes), so Forma's real-world advantage shrinks once that is counted. In his closest head-to-head comparison, Forma still won, finishing in 9 minutes 20 seconds against Blender's 11.5 minutes (about 20% less time) and roughly a third cheaper, because Forma's text \"recipes\" run about half as many lines as equivalent Blender Python scripts.\n\n**Reliability and quality:** Blender proved more reliable on a first attempt, succeeding 14 out of 14 times with paid AIs versus only 10 out of 14 for Forma, largely because models trained mostly on years of Blender example code hit Forma-specific syntax traps (Claude Opus and once Sonnet tried assigning paint before a shape existed; GPT-6.2 Astra once dropped quote marks off a color name). By the AI adjudicator's scoring, the single best result overall was GPT-6.2 Sol in Blender at a perfect 10/10 after a self-correction pass, costing about 8 cents; the best Forma result was Claude Fable 5.2 at 9/10 for about 41 cents, roughly 6.5 times pricier than Sol's winning Forma run. Forma also enforces fully watertight geometry (useful for 3D printing) but produces more visibly faceted models, using roughly a quarter the triangle count of comparable Blender output.\n\n**Verdict:** UnderJim's conclusion is that Forma is genuinely quicker than Blender, but only by a modest multiple rather than the marketed 77 times, and it is currently worse than Blender at producing an accurate character likeness. He notes Forma had been public for barely a day at the time of testing, with newer point releases already shipped the same day he recorded, so he expects character-generation quality to improve quickly.",
+    "why_valuable": "Gives anyone evaluating AI-driven 3D modeling tools (hobbyists, game/3D artists, or teams deciding whether to adopt Forma over Blender-plus-AI scripting) a grounded cost/speed/quality comparison instead of taking a viral 77x claim at face value: real per-attempt pricing (2 cents to 41 cents), first-attempt success rates, and the finding that AI \"writing\" time, not engine speed, dominates total generation time — useful for deciding whether to switch tools now or wait for Forma to mature.",
+    "key_takeaways": [
+      "The makers' own benchmark claims 77x faster startup (16.9ms vs 1.3s) and a 95.5% vs 79.1% success rate within 3 tries on simple exact-size parts; UnderJim's own engine-only test (a cyan plate with a hole, built 5 times each) measured about 10x (roughly 0.1s vs 1s), not 77x, which he attributes to running Forma's npm/Node.js build on Windows rather than the makers' own setup.",
+      "AI \"writing\" time (the model composing code), not raw engine speed, makes up roughly 85% of total generation time per attempt, so Forma's real-world advantage narrows to about 20% less time and roughly a third less cost in his closest head-to-head test (9m20s for Forma vs 11.5 minutes for Blender).",
+      "Forma was less reliable on the first try with paid AIs: Blender succeeded first attempt in 14 of 14 cases versus only 10 of 14 in Forma, because models like Claude Opus and GPT-6.2 Astra hit Forma-specific syntax errors such as assigning paint colors before a shape exists.",
+      "The highest AI-adjudicated visual score across the whole test was GPT-6.2 Sol in Blender, scoring 10/10 after a self-correction pass for about 8 cents (its unrevised first attempt scored 9/10 for 6–7 cents).",
+      "The best Forma result was Claude Fable 5.2 at 9/10, but at roughly 41 cents per attempt — about 6.5 times the price of GPT-6.2 Sol's winning Forma run.",
+      "Forma enforces watertight geometry (it refuses shapes with surface gaps), making every output ready for 3D printing, but its models use roughly a quarter the triangle count of equivalent Blender models, giving them a more faceted, \"cut gem\" look.",
+      "The cheapest usable result in the whole test was GPT-6.1 Terra in Forma, scoring 7/10 for about 2 cents.",
+      "UnderJim's bottom line: Forma is genuinely quicker than Blender (roughly 10x at the engine level, less once AI writing time is counted) but not the marketed 77x, and it currently produces a worse likeness than Blender; he notes Forma had been public for only one day at test time, with newer point releases already shipped."
+    ],
+    "chapters": [
+      {
+        "start_seconds": 0,
+        "timestamp": "0:00",
+        "title": "77 times faster than Blender?",
+        "description": "UnderJim opens by citing a claim from WrongNebula on X that a Rust rewrite of Blender called Forma is 77 times faster, 100 times lighter, and saves up to 15 times the tokens when generating 3D models, and states he intends to test whether those numbers hold up. He explains his test design: feeding the same cartoon avatar of himself into 14 different AI models, including GPT-6.2 Sol and Astra, three Claude 5.x variants, Gemini 4 Hydrogen and several local models, and instructing each to build a riggable 3D character. He teases that results vary wildly in quality, cost and time, deferring the actual verdict with a tongue-in-cheek subscribe request before diving into the test.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 82,
+        "timestamp": "1:22",
+        "title": "The short answer",
+        "description": "UnderJim gives his headline verdict upfront: Forma's engine is genuinely faster than Blender, but only by about 10 times on his own PC rather than the claimed 77 times, and he flags that even a real 10x multiple on the engine itself may matter less than it sounds once the rest of the pipeline is accounted for. He briefly introduces himself as UnderJim before moving into background on what Forma actually is.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 104,
+        "timestamp": "1:44",
+        "title": "What is Forma?",
+        "description": "UnderJim explains that Forma, released that same morning (2 December) and already picking up GitHub stars fast, lets an AI build 3D shapes by writing a short text 'recipe' instead of clicking through a GUI, which its makers call a headless rewrite of Blender built specifically for AI agents to drive via text. He demonstrates with his own head: the same job took a 45-line Forma recipe versus a 320-line Python script in Blender, roughly half the characters, and notes Forma's installed footprint is under a megabyte against Blender's roughly one gigabyte, a thousand-times difference in size.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 193,
+        "timestamp": "3:13",
+        "title": "What does Forma promise?",
+        "description": "UnderJim lays out Forma's own benchmark claims: a cold-start test that builds and saves a small part took 16.9 milliseconds in Forma against 1.3 seconds in Blender (the source of the 77x figure), Blender needed three and a half times the tokens Forma used, and within three tries Forma's own parts succeeded 95.5% of the time versus 79.1% for Blender. He points out these maker benchmarks were run on simple, exact-dimension parts like a flange, pipe joint, nut, mug and bowl rather than anything organic, which is why he decided to throw a much harder task, a cartoon human head, at it instead.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 252,
+        "timestamp": "4:12",
+        "title": "How the test works",
+        "description": "UnderJim details his methodology: every AI received the identical drawing of his own cartoon likeness and had to infer depth itself, then wrote code that built the model, photographed it from four angles, and got one further revision attempt to fix problems. Each result was scored out of 10 across five criteria, shape, face and hair, shirt and badge, side and back, and overall finish, across 14 models (7 paid from OpenAI and Anthropic, 3 free online, and 4 small local models on his own GPU), producing 93 attempts, 43 finished models, and a total API cost of about $6.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 307,
+        "timestamp": "5:07",
+        "title": "Is Forma quicker?",
+        "description": "Testing the engines alone with a simple cyan plate with a hole, built five times each, UnderJim measures Forma at about a tenth of a second against Blender's roughly one second, a real 10x speed-up though far short of the marketed 77x, which he attributes to his own npm/Node.js-on-Windows setup rather than the makers' environment. He finds the bigger time cost is actually the AI's writing stage, which ate roughly 85% of total time per attempt (14 seconds to nearly three minutes per model); because Forma's recipes run about half the length of Blender's scripts, all seven paid AIs wrote them roughly a quarter faster and six of seven were cheaper, and in his closest head-to-head Forma finished in 9 minutes 20 seconds against Blender's 11.5 minutes, about 20% less time and a third less money.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 395,
+        "timestamp": "6:35",
+        "title": "Did it work first time?",
+        "description": "UnderJim finds Forma falls down on first-attempt reliability: all 14 of 14 first paid-AI attempts built a working model in Blender, but only 10 of 14 succeeded first time in Forma. He traces the failures to syntax quirks: Claude Opus tried to lay out paint colors before creating a shape (invalid in Forma, so it failed at line one both times), Claude Sonnet did the same once, and GPT-6.2 Astra once left quote marks off a color name so Forma searched for a nonexistent material called 'Ink'. He puts this down to the AIs having seen years of Blender example code but very little of Forma's brand-new syntax, though every model did eventually produce a finished model in both tools once given a chance to revise.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 463,
+        "timestamp": "7:43",
+        "title": "The models: AIs on my own graphics card",
+        "description": "UnderJim introduces the local, GPU-only portion of his test: four small AI models run on his own RTX 3080 Ti with 12 GB of memory, which collectively needed 31 attempts across both tools just to produce usable 3D models. As an early example of the quality ceiling for these smaller models, he shows Gemma 4 12B's Blender attempt scoring just 1 out of 10, a blank, oversized head with legs floating disconnected underneath the body.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 490,
+        "timestamp": "8:10",
+        "title": "Gemma 4 12B",
+        "description": "Reviewing Gemma 4 12B's results side by side, UnderJim describes the Blender output as little more than a massive egg-shaped head sitting on a cardboard-box body with thin, awkward arms. The Forma version fares no better, reduced to what he calls essentially a box that looks like he has 'fallen over' and come apart, making Gemma 4 12B the weakest performer shown so far in either tool.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 526,
+        "timestamp": "8:46",
+        "title": "Gemma 4 31B",
+        "description": "Run through the free Google API, Gemma 4 31B gives mixed Blender results: its first trial scores a respectable 6 out of 10 with a square-bodied, bipedal figure despite an odd bowl-cut hairstyle, but the second trial collapses to 2 out of 10 with a random monocle and no nose or eyes. UnderJim says the Forma version does not improve on this, describing disembodied arms and a head he compares to a golf ball, making it one of the weaker results across both engines for this model.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 572,
+        "timestamp": "9:32",
+        "title": "Gemini 4 Hydrogen",
+        "description": "Its Forma attempt scores 7 out of 10 for visual accuracy, though UnderJim describes the body as an odd rectangular, diamond-like shape with sleeves he compares to a Scout uniform's tie woggle. He calls the matching Blender version a near toss-up: the body is more naturally oval-shaped and the arms are broken, but it has a smile and what he calls a 'nifty hairdo', and on balance he says he would probably give the edge to the Blender result.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 604,
+        "timestamp": "10:04",
+        "title": "Claude vs OpenAI",
+        "description": "This short transition sets up the head-to-head UnderJim has been building toward: Claude's models against OpenAI's across both Blender and Forma, specifically teasing whether GPT-6.2 Sol or Claude Fable 5.2 will come out on top. It serves purely as a pivot point before he works through each Claude and OpenAI model's results individually in the chapters that follow.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 615,
+        "timestamp": "10:15",
+        "title": "Claude Haiku 5.5",
+        "description": "This model struggles in Blender, UnderJim says, with its second trial scoring just 2 out of 10 due to a huge, strangely boxed body and dismembered hands, saved only by an incidentally seasonal snowman-style smile; the first trial fares a little better with a more rounded body shape. He finds the Forma version noticeably more pleasing, giving him a Friar Tuck-style haircut on the first try and his hair back on the second, though a revision pass covers the hair with a bowl cut and leaves proportions slightly off, with feet reaching the legs but legs not quite reaching the body — which he sums up simply as 'progress'.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 665,
+        "timestamp": "11:05",
+        "title": "Claude Sonnet 5.5",
+        "description": "This model marks a step up in sophistication for UnderJim: the first trial produces a big, blocky body that the second trial reshapes into more of a keg-like form, though the face unexpectedly develops a golf-ball-like bumpy texture. He says the results are starting to feel like genuine progress and are noticeably more pleasing to look at than the smaller or earlier Claude models covered just before this one.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 686,
+        "timestamp": "11:26",
+        "title": "Claude Opus 5.5",
+        "description": "UnderJim finds Claude Opus 5.5's outputs confusing and inconsistent: he says he can't tell what happened in the trial 1 revision at all, while the original first version looks better overall but leaves him sticking his tongue out with an ambiguous expression somewhere between happy and disgusted. He judges the revision pass a step backward, and while trial 2 adds more facial and sleeve detail, he says the extra detail still doesn't come together into a correct-looking result.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 718,
+        "timestamp": "11:58",
+        "title": "Claude Fable 5.2",
+        "description": "This model produces UnderJim's best result up to this point: the first Blender trial scores 9 out of 10, which he describes as having a friendly vibe despite an exaggerated 'Peter Sellers doing a Chinese man impression' look, and he says he actually prefers that first trial over the equally-scored second one. The Forma attempts score slightly lower at 8 and 9 out of 10, with the first showing an unnatural body shape and a recurring golf-ball-textured face, and a revision that removes the texture but adds an unwanted mole; a second Forma revision ends up looking like a Funko Pop figure. He concludes that Blender's trial 1 with Fable 5.2 is, in his words, 'the best so far' across every model tested to this point.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 809,
+        "timestamp": "13:29",
+        "title": "GPT-6.1 Terra",
+        "description": "Moving to OpenAI's budget-tier model, GPT-6.1 Terra's Blender output comes out looking, in UnderJim's words, like it is wearing an 'UnderJim outfit', an interesting but off-target aesthetic that repeats in the second trial. He says Forma gets noticeably closer to his actual likeness, with the first trial giving an unexpected 'French vibe' and the second producing a portly, egg-shaped body with exaggerated puffy shoulders and a middle parting he hasn't worn in years.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 860,
+        "timestamp": "14:20",
+        "title": "GPT-6.2 Sol",
+        "description": "This higher-end OpenAI model delivers what UnderJim calls genuinely decent, Lego-like results in Blender, with the first trial getting the body shape, shoulders, t-shirt collar and quiff right enough that he rates it a usable 3D model on par with Claude Fable 5.2. The Forma version is blockier with more visible flat faces and noticeably fewer polygons, and a revision pass only smooths the face slightly without closing the detail gap to Blender; the second Forma trial gets the sleeves right initially but wrong again after revision.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 933,
+        "timestamp": "15:33",
+        "title": "GPT-6.2 Astra",
+        "description": "OpenAI's top model in the test produces Blender results UnderJim rates close to Claude Fable 5.2's, with the first trial scoring 9 out of 10 and the choice between the two coming down mostly to taste, though he leans toward Fable 5.2 having slightly more detail. He says the Forma version falls short of its own Blender counterpart here, with less facial rounding and a less convincing body, concluding plainly that 'Blender probably wins it' for this particular model.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 991,
+        "timestamp": "16:31",
+        "title": "Who takes the crown?",
+        "description": "UnderJim calls the overall winner a toss-up between GPT-6.2 Sol's revised first trial and Claude Fable 5.2's first Blender trial, saying the choice comes down to whether you prefer Fable's 'Funko Pop' head style or Sol's more proportioned arms and head. By the test's own AI-adjudicated scoring, though, GPT-6.2 Sol in Blender comes out on top with a perfect 10 out of 10 after a self-correction pass, getting hair, badge and sleeves right from every angle for about 8 cents (its unrevised first attempt scored 9 for only 6–7 cents). The best Forma result overall is Claude Fable 5.2 at 9 out of 10 with correct sleeve colors, but at roughly 41 cents per attempt, about six and a half times what Sol cost to run in Forma.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1065,
+        "timestamp": "17:45",
+        "title": "Smooth or faceted, and 3D printing",
+        "description": "UnderJim explains a visible stylistic difference: Forma's models tend to look more faceted, like a cut gem, because his head-to-head comparison found the typical Blender model used over four times as many triangles for a smoother finish. He notes a practical upside to Forma's approach, though — it refuses to generate any shape with gaps in its surface, meaning every model comes out watertight and therefore ready for 3D printing, even if he jokes he's not sure why anyone would print his cartoon head.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1099,
+        "timestamp": "18:19",
+        "title": "The cheapest decent me",
+        "description": "For the best value result of the entire test, UnderJim names GPT-6.1 Terra's Forma attempt, which scored a respectable 7 out of 10 for visual accuracy while costing only about 2 cents to generate. He frames this as proof that a usable likeness doesn't require the most expensive model, especially when using Forma's cheaper, shorter recipes.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 1110,
+        "timestamp": "18:30",
+        "title": "Quicker, or better? The verdict",
+        "description": "UnderJim delivers his closing verdict: Forma is indeed a bit quicker than Blender, but only by a modest margin rather than the marketed 77 times, and when it comes to actually producing an accurate likeness of him, he says the answer is simply 'no, unfortunately'. He tempers the criticism by noting Forma was released only the day before he recorded, so its character-generation quality could improve quickly, and he closes by thanking WrongNebula for creating the tool and inviting viewers to share their own Forma or Blender-with-AI experiments.",
+        "source": "creator"
+      }
+    ],
+    "first_detected_at": "2026-12-09T06:00:54+02:00",
+    "summarized_at": "2026-12-09T06:11:26+02:00"
+  },
+  {
+    "id": "et7RF_11qC0",
+    "title": "ElevenLabs for FREE? This App Cloned My Voice (Claude + VoiceStudio)",
+    "channel": "Erik Kos",
+    "upload_date": "20261202",
+    "duration_seconds": 510,
+    "thumbnail": "https://i.ytimg.com/vi/et7RF_11qC0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=et7RF_11qC0",
+    "description": "I pay $22 a month for an ElevenLabs clone of my voice. So I cloned that clone for free, on my own laptop, and put them against each other in a blind test.\n\n📄 The prompts + my voice clone checklist are in my community: erikkos.com\n\nIn this video, I set up VoiceStudio, a free, open-source alternative to ElevenLabs that runs on your own computer. Claude Code does the whole install from one prompt. Then I clone my voice from 12 seconds of audio, try voice design and Spanish, test it against my paid clone (right words, voice match, speed), and show the one setting that decides if you're allowed to use it on a monetized channel. At the end, Claude writes a voiceover and reads it in my cloned voice.\n\n━━━━━━━━━━━━━━━━━━━━━━\n⏱️ CHAPTERS\n━━━━━━━━━━━━━━━━━━━━━━\n0:00 My paid voice vs a free one\n1:16 What VoiceStudio is\n2:05 The credit math\n2:45 Install with one prompt to Claude\n3:39 Clone your voice (the trick)\n4:33 Voice design and other languages\n5:11 The test: 4 lines x 3 voices\n6:21 The license setting\n7:07 Claude writes it, my voice reads it\n7:51 Verdict and the answers\n\n━━━━━━━━━━━━━━━━━━━━━━\n🛠️ PROMPTS USED\n━━━━━━━━━━━━━━━━━━━━━━\n▸ Install VoiceStudio (paste into Claude Code)\nInstall VoiceStudio from github.com/debpalash/VoiceStudio on this computer. Set it up with a free voice-cloning model I'm allowed to use for paid YouTube videos, start it, and give me the link to open it in my browser. Fix any errors along the way.\n\n▸ Write a voiceover and read it in your voice\nWrite a 20-second intro for a YouTube video about [your topic]. Keep it calm, like a normal person talking. Then use VoiceStudio to read it in my saved voice \"[your voice name]\", and save the audio as intro.wav in this folder.\n\n━━━━━━━━━━━━━━━━━━━━━━\n🔗 WHAT I USED\n━━━━━━━━━━━━━━━━━━━━━━\nVoiceStudio: debpalash / VoiceStudio on GitHub\nModel: Qwen3-TTS 0.6B Base (license: commercial use OK)\nNot for monetized videos: OmniVoice, the default model (non-commercial license)\nComputer: M1 Mac, 16 GB\n\n━━━━━━━━━━━━━━━━━━━━━━\n⚠️ USE RESPONSIBLY\n━━━━━━━━━━━━━━━━━━━━━━\nOnly clone your own voice, or a voice you have permission to use. Check each model's license in Settings, Models before you use it for paid work. My numbers come from one test on one laptop; yours will depend on your computer.\n\nNot affiliated with or endorsed by ElevenLabs, Anthropic, or the makers of VoiceStudio.\n\n💬 Which voice was the paid one, A, B or C? Tell me in the comments.\n\n#ClaudeCode #VoiceStudio #ElevenLabs #AIVoice #VoiceCloning #OpenSource",
+    "summary": "**The cost problem that started it:** Erik Kos pays $22 a month for ElevenLabs' Creator plan to narrate every video with a clone of his own voice, which includes roughly 120,000 credits at about one credit per character; since one minute of his narration runs around 1,000 characters, a 10-minute video should cost roughly 10,000 credits if every line lands on the first take, which he says never happens. He reports burning almost 150,000 credits this month alone on tests, retakes, music and sound effects, leaving him only about 11,000 credits, barely enough to finish this video, which pushed him to test a free alternative.\n\n**What VoiceStudio is and how it installs:** VoiceStudio is an open-source app with over 100,000 GitHub stars that runs entirely on the user's own computer with no account or credit system, needing only an Apple Silicon Mac, Windows, or Linux PC with about 10GB free space; Erik ran it on an ordinary M1 Mac with 16GB RAM. It replicates ElevenLabs' core features (cloning, voice design from a text description, dubbing, audiobook creation, speech-to-text) and installs from a single Claude Code prompt, during which Claude autonomously noticed that the app's default model carries a non-commercial license and swapped in a different, commercially usable one before installing anything.\n\n**The cloning trick and the blind test:** His key finding on cloning quality was that feeding VoiceStudio 12 seconds of his already-clean, processed ElevenLabs voice (rather than a raw, noisy vlog clip) produced a much cleaner free clone, since whatever noise is in the source clip carries through to every generated line. He then ran a structured blind test, four lines each spoken by three voices: his paid ElevenLabs clone, and two free VoiceStudio models, Qwen3 and OmniVoice, both themselves cloned from the same 12-second ElevenLabs sample.\n\n**The numbers:** On word accuracy (checked via speech-to-text), ElevenLabs and Qwen3 got every word right while OmniVoice dropped the first word of one line. On voice-match scoring against his real ElevenLabs narration, ElevenLabs scored 0.95 against itself, OmniVoice also scored 0.95, and Qwen3 scored 0.93, putting the free clones nearly on par with the paid one, though he notes all of them are copying his processed ElevenLabs voice rather than his raw voice, and score lower against that. On speed, ElevenLabs renders a line in about 3 seconds in the cloud versus roughly 10 to 30 seconds locally on his laptop depending on the free model used.\n\n**The licensing catch and the verdict:** Erik flags that VoiceStudio's default model, OmniVoice, is licensed for non-commercial use only, meaning it's fine for a personal voice note but not legal for narrating a monetized YouTube channel or paid client work, while Qwen3's license permits commercial use; every model's license is visible under Settings then Models in the app. He also demonstrates that because VoiceStudio runs locally, Claude Code can call it directly, writing a short intro script, generating the audio in his cloned voice, and self-checking the result via speech-to-text without any manual copy-pasting. His final verdict is that VoiceStudio comes closer to matching ElevenLabs for narration than he expected, and saves real money for anyone producing a lot of voiceovers, though ElevenLabs remains faster, easier, and doesn't require a capable computer; he reveals his blind test answers (A=ElevenLabs, B=OmniVoice, C=Qwen3) and confirms his own video's narration secretly switched from the paid to the free voice during the cloning section.",
+    "why_valuable": "Gives anyone narrating YouTube videos, audiobooks, or multilingual content a concrete, tested alternative to paying $22+/month for ElevenLabs: a free local tool with near-identical voice-match scores (0.93–0.95) and word accuracy, a specific install method via Claude Code, the licensing trap to avoid (OmniVoice's non-commercial default license) before using it on a monetized channel, and the cloning technique (seed from a clean existing voice clone rather than a noisy raw clip) that actually produces usable results.",
+    "key_takeaways": [
+      "ElevenLabs' Creator plan costs $22/month for about 120,000 credits (roughly 1 credit per character); Erik used almost 150,000 credits this month on tests, retakes, music and sound effects, leaving only about 11,000 credits — barely enough for this video.",
+      "VoiceStudio (open-source, 100,000+ GitHub stars) runs fully locally with no account or credits, needs about 10GB of free space, and Erik ran it on an ordinary M1 Mac with 16GB of RAM.",
+      "Installing VoiceStudio took one Claude Code prompt; Claude autonomously detected that the app's default model, OmniVoice, carries a non-commercial license and swapped in a different, commercially usable model before installing anything.",
+      "Cloning trick: feeding VoiceStudio a clean 12-second clip of his own already-processed ElevenLabs voice, instead of a raw, noisy vlog clip, produced a much cleaner free clone, since source-clip noise reproduces in every generated output line.",
+      "In a blind 4-line, 3-voice test, ElevenLabs and the free Qwen3 model got every word right (speech-to-text check), while the free OmniVoice model dropped one word.",
+      "Voice-match scores against his real ElevenLabs narration: ElevenLabs 0.95 (self-reference), OmniVoice 0.95, and Qwen3 0.93 — nearly matching the paid clone, though all are copying his processed ElevenLabs voice rather than his raw voice.",
+      "Speed comparison: ElevenLabs renders a line in about 3 seconds in the cloud, versus roughly 10 seconds for the faster free model and about 30 seconds for OmniVoice, both run locally on his M1 laptop.",
+      "Licensing matters before monetized use: OmniVoice (VoiceStudio's default model) is non-commercial-only, so it's fine for personal use but not for a monetized channel or paid client work, while Qwen3's license permits commercial use — check each model's license under Settings then Models before paid use."
+    ],
+    "chapters": [
+      {
+        "start_seconds": 0,
+        "timestamp": "0:00",
+        "title": "My paid voice vs a free one",
+        "description": "Erik opens by revealing that every video on his channel is narrated by an ElevenLabs clone of his voice, which costs him $22 a month, and that this week he found a free, open-source app that clones a voice from just 15 seconds of audio and runs entirely on his own laptop. He plays the same line three times, one from his paid ElevenLabs clone and two from the free tool, challenging viewers to guess which is which, and frames the real difficulty in voice cloning as not matching the sound but making a clone sound like it's actually thinking while it talks. He also sets up a hidden challenge: his own narration secretly switches from the paid to the free voice partway through the video, and he asks viewers to spot exactly where.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 76,
+        "timestamp": "1:16",
+        "title": "What VoiceStudio is",
+        "description": "Erik introduces the free tool as VoiceStudio, an open-source app with over 100,000 GitHub stars that runs entirely on the user's own computer with no account or credit system. He says it matches ElevenLabs' core features: cloning a voice, designing an entirely new voice from a text description, dubbing a video into another language, turning a book into an audiobook, and transcribing speech to text. He frames it as useful for YouTube narrators who want to redo lines without watching a credit counter, authors converting books to audiobooks, and short-form creators dubbing into languages like Spanish or Hindi, and notes it only needs an Apple Silicon Mac, or a Windows/Linux PC, plus about 10 GB of free space — he ran it on an ordinary M1 Mac with 16 GB of memory.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 125,
+        "timestamp": "2:05",
+        "title": "The credit math",
+        "description": "Erik breaks down why ElevenLabs' cost adds up: its Creator plan costs $22 a month for about 120,000 credits, roughly one credit per character, and since one minute of his narration runs about 1,000 characters, a 10-minute video should cost around 10,000 credits if every line lands on the first take, which he says never happens. He reveals he burned almost 150,000 credits this month alone on tests, retakes, music and sound effects, leaving him with only about 11,000 credits left, just enough to finish this video, versus a free local tool where a retake costs nothing but a few seconds of waiting.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 165,
+        "timestamp": "2:45",
+        "title": "Install with one prompt to Claude",
+        "description": "Erik shows the install requires no coding: he opens Claude Code and pastes a single prompt asking it to install VoiceStudio from GitHub, set it up with a voice-cloning model he's allowed to use on paid YouTube videos, start it, and hand him the link. He highlights that Claude proactively noticed, before installing anything, that the app's default voice model carries a non-commercial license and swapped in a different model on its own initiative, then downloaded a few gigabytes and fixed errors automatically when something broke. Once installed, opening the link in a browser launches the app, which on first run checks the computer's specs, asks which models to download, and asks about sharing usage stats — a prompt Erik says you can simply decline.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 219,
+        "timestamp": "3:39",
+        "title": "Clone your voice (the trick)",
+        "description": "Erik reveals the trick that improved his results: his first cloning attempt used a raw vlog clip and ended up copying his phone mic's sound and room acoustics into every output, so instead he fed VoiceStudio 12 seconds of his already-clean paid ElevenLabs voice, letting the free clone inherit that clean sound. For anyone without a paid clone, he recommends a quiet-room clip with no music, phone-call audio, or shouting, since whatever noise is in the source clip reproduces in every generated line, and stresses only cloning voices you own or have permission to use. After the app transcribes the sample clip and the voice is named and saved, typing new text and pressing synthesize took about 10 seconds for a 6-second line on his M1 Mac.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 273,
+        "timestamp": "4:33",
+        "title": "Voice design and other languages",
+        "description": "Beyond cloning, Erik demonstrates VoiceStudio's voice-design feature, typing a description — 'a warm, elderly British storyteller' — and having the app generate a voice that never existed from scratch, playing a sample storytelling clip as proof. He also shows that a cloned voice isn't limited to its original language, playing the same cloned voice reading a line in Spanish, a language he says he doesn't actually speak himself.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 311,
+        "timestamp": "5:11",
+        "title": "The test: 4 lines x 3 voices",
+        "description": "To avoid judging by ear alone, Erik runs a structured test: four lines, each spoken by his paid ElevenLabs clone (trained on 33 minutes of his vlogs) and by two free VoiceStudio models, Qwen3 and OmniVoice, both cloned from just 12 seconds of that paid voice. Checking word accuracy with speech-to-text, ElevenLabs and Qwen3 got every word right while OmniVoice dropped the first word of one line; checking voice-match scores against his actual ElevenLabs narration, ElevenLabs scored 0.95 against itself, OmniVoice also hit 0.95, and Qwen3 scored 0.93, putting the free clones almost on par with the paid one — though he notes all of them are copying his ElevenLabs voice rather than his real unprocessed voice, and score lower against that. On speed, ElevenLabs takes about three seconds per line in the cloud versus roughly 10 seconds on his laptop for the faster free model and about 30 seconds for OmniVoice.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 381,
+        "timestamp": "6:21",
+        "title": "The license setting",
+        "description": "Erik flags what he calls the setting most videos about this skip: VoiceStudio's default model, OmniVoice, carries a non-commercial license, so it's fine for a casual voice note to friends but not legal for narrating a monetized YouTube channel or doing paid client work, whereas the same narration using Qwen3 is fine because its license permits commercial use. He shows that every model's license is listed under Settings then Models inside the app, and says to check this before using any output for paid work, adding the additional rules to only clone your own voice or one you have explicit permission to use, and to tick YouTube's disclosure box for altered or synthetic content.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 427,
+        "timestamp": "7:07",
+        "title": "Claude writes it, my voice reads it",
+        "description": "Erik shows his favorite integration: because VoiceStudio runs locally, Claude Code can call it directly without any copy-pasting between apps. In the same Claude session, he asks it to write a short video intro and read it aloud in his saved cloned voice; Claude writes the script, sends it to VoiceStudio, saves the resulting audio file, and then checks its own output with speech-to-text, catching a small extra sound at the start of the recording and offering to redo the take on its own. He plays the finished clip Claude produced end-to-end with no manual steps and no credit cost.",
+        "source": "creator"
+      },
+      {
+        "start_seconds": 471,
+        "timestamp": "7:51",
+        "title": "Verdict and the answers",
+        "description": "Erik gives his final verdict: for narration purposes VoiceStudio comes closer to matching ElevenLabs than he expected, though ElevenLabs remains faster, easier, and doesn't require a capable computer — but for anyone producing a lot of voiceovers, the free local tool saves real money over time. He then reveals the answers to his own blind tests: in the opening comparison, voice A was ElevenLabs, B was OmniVoice and C was Qwen3, and he confirms the free voice secretly took over his own narration at the start of the cloning section and handed back to the paid voice right after, inviting viewers to say in the comments whether they'd spotted it.",
+        "source": "creator"
+      }
+    ],
+    "first_detected_at": "2026-12-09T06:00:54+02:00",
+    "summarized_at": "2026-12-09T06:11:26+02:00"
+  },
+  {
     "id": "wc6-X5Z4hpk",
     "title": "Why 2027 Will Break Traditional Careers | Tony Robbins",
     "channel": "Arnextor",
